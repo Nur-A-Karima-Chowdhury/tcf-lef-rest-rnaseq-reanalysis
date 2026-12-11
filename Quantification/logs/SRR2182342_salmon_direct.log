@@ -1,0 +1,33 @@
+[2m2026-12-09T13:15:17.200211Z[0m [33m WARN[0m [2msalmon[0m[2m:[0m --validateMappings has no effect (deprecated in salmon too): selective alignment is the default mapping mode; pass --sketch for pseudoalignment.
+[2m2026-12-09T13:15:17.238914Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading SSHash dictionary from /mnt/d/Projects/ibc2027_tf_signatures/reference/mm9_ensembl67/salmon_index/index.ssi
+[2m2026-12-09T13:15:17.703408Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   k=31, 468498 strings
+[2m2026-12-09T13:15:17.703851Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading contig table from /mnt/d/Projects/ibc2027_tf_signatures/reference/mm9_ensembl67/salmon_index/index.ctab
+[2m2026-12-09T13:15:17.786957Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   468498 contigs, 1899526 entries, entry_width=35 bits
+[2m2026-12-09T13:15:17.788231Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading reference info from /mnt/d/Projects/ibc2027_tf_signatures/reference/mm9_ensembl67/salmon_index/index.refinfo
+[2m2026-12-09T13:15:17.893734Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   88315 references, max_ref_len=106824
+[2m2026-12-09T13:15:17.894900Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading equivalence class table from /mnt/d/Projects/ibc2027_tf_signatures/reference/mm9_ensembl67/salmon_index/index.ectab
+[2m2026-12-09T13:15:17.928709Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   468498 tiles, 321438 ECs, 1475563 label entries
+[2m2026-12-09T13:15:17.929362Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   ref_shift=18, pos_mask=0x1ffff
+[2m2026-12-09T13:15:18.360148Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"index_load" [3melapsed_s[0m[2m=[0m1.135764216
+[2m2026-12-09T13:15:18.489192Z[0m [32m INFO[0m [2mpiscem_rs::io::calibrate[0m[2m:[0m using the serial decoder: 2 threads for 1 gzip input(s) is below the 50 threads per input needed before parallel decoding adds concurrency the serial path does not already have
+[2m2026-12-09T13:15:18.492970Z[0m [32m INFO[0m [2msalmon_quant::decode[0m[2m:[0m thread execution plan [3mrequested_budget[0m[2m=[0m2 [3meffective_budget[0m[2m=[0m2 [3mmapping_threads[0m[2m=[0m2 [3mdecode_slots[0m[2m=[0m0 [3mparallel_decode[0m[2m=[0mfalse [3mreason[0m[2m=[0mPolicyDeclined
+[2m2026-12-09T13:15:18.493681Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapping reads (selective-alignment mode, 2 threads)
+[2m2026-12-09T13:18:52.408197Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapped 28453683 / 37384850 fragments (76.11%)
+[2m2026-12-09T13:18:52.409097Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"mapping" [3melapsed_s[0m[2m=[0m217.222211459
+[2m2026-12-09T13:18:52.410200Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"eff_length_collapse" [3melapsed_s[0m[2m=[0m0.001103482
+[2m2026-12-09T13:18:52.427578Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"em_bias" [3melapsed_s[0m[2m=[0m0.017374015
+[2m2026-12-09T13:18:52.428318Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"posterior" [3melapsed_s[0m[2m=[0m0.000742783
+[2m2026-12-09T13:18:52.432287Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m writing results to /mnt/d/Projects/ibc2027_tf_signatures/results/step4/quant/48h/SRR2182342
+[2m2026-12-09T13:18:52.513070Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.084750292
+[2m2026-12-09T13:18:52.514134Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m deterministic: mapped 28453683 / 37384850 fragments (76.11%); quantifying from intermediate RAD
+[2m2026-12-09T13:18:52.551438Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m quantifying from RAD (salmon SA), 88315 references
+[2m2026-12-09T13:18:52.552249Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m using fragment-length distribution baked in the RAD header
+[2m2026-12-09T13:18:52.552646Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m library format under `-l A`: U (baked in RAD header)
+[2m2026-12-09T13:18:52.552988Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m single-end fragment-length term: default prior widened to mean=250.0, sd=100.0 (pass --fldMean/--fldSD to use a known distribution as given)
+[2m2026-12-09T13:19:00.455715Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m mapped 28453683 / 37384850 fragments from RAD
+[2m2026-12-09T13:19:00.714114Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"rad_read" [3melapsed_s[0m[2m=[0m8.199406739
+[2m2026-12-09T13:19:04.095547Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m EM: 14494 connected components, each iterated until it converged (median 50 iterations, most 10000); 3 slowly mixing component(s) (0.09% of fragments) met the convergence criterion but were still shifting mass between near-identical transcripts at the 10000-iteration cap, and stop there
+[2m2026-12-09T13:19:04.097126Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"em_bias" [3melapsed_s[0m[2m=[0m3.383015752
+[2m2026-12-09T13:19:04.104021Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"posterior" [3melapsed_s[0m[2m=[0m0.006891975
+[2m2026-12-09T13:19:04.771816Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.6677968
+[2m2026-12-09T13:19:04.773686Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m 37384850 fragments from intermediate RAD, 28453683 quantified (76.11%); 299729 equivalence classes

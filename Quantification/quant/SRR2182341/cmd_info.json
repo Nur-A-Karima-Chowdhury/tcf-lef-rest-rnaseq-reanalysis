@@ -1,0 +1,13 @@
+{
+  "salmon_version": "2.11.0",
+  "index": "/mnt/d/Projects/ibc2027_tf_signatures/reference/mm9_ensembl67/salmon_index",
+  "libType": "A",
+  "output": "/mnt/d/Projects/ibc2027_tf_signatures/results/step4/quant/48h/SRR2182341",
+  "mates1": [],
+  "mates2": [],
+  "unmatedReads": [
+    "/mnt/d/Projects/ibc2027_tf_signatures/work/fastq_tmp/SRR2182341.fastq.gz"
+  ],
+  "threads": 2,
+  "sketch": false
+}

@@ -1,0 +1,26 @@
+Read1 before filtering:
+total reads: 22967729
+total bases: 2319740629
+Q20 bases: 1948329937(83.9891%)
+Q30 bases: 1761680664(75.943%)
+Q40 bases: 493200133(21.261%)
+
+Read1 after filtering:
+total reads: 22967729
+total bases: 2319740629
+Q20 bases: 1948329937(83.9891%)
+Q30 bases: 1761680664(75.943%)
+Q40 bases: 493200133(21.261%)
+
+Filtering result:
+reads passed filter: 22967729
+reads failed due to low quality: 0
+reads failed due to too many N: 0
+
+Duplication rate (may be overestimated since this is SE data): 25.5518%
+
+JSON report: /mnt/d/Projects/ibc2027_tf_signatures/results/step4/qc/48h/SRR2182349.json
+HTML report: /mnt/d/Projects/ibc2027_tf_signatures/results/step4/qc/48h/SRR2182349.html
+
+fastp -i /mnt/d/Projects/ibc2027_tf_signatures/work/fastq_tmp/SRR2182349.fastq.gz --disable_adapter_trimming --disable_quality_filtering --disable_length_filtering --thread 2 --json /mnt/d/Projects/ibc2027_tf_signatures/results/step4/qc/48h/SRR2182349.json --html /mnt/d/Projects/ibc2027_tf_signatures/results/step4/qc/48h/SRR2182349.html 
+fastp v1.4.0, time used: 21 seconds
