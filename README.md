@@ -7,6 +7,7 @@ Pre-registered RNA-seq reanalysis of TCF/LEF and REST target signatures in stres
 | Stage | Folder | Status |
 |---|---|---|
 | Data download (SRA Toolkit), QC (fastp) and transcript quantification (Salmon), 48h group | [`Quantification/`](Quantification/) | complete |
+| RNA-seq QC and differential expression (DESeq2), 48h group | [`DifferentialExpression/`](DifferentialExpression/48h) | complete |
 | Downstream analysis | (to be added) | planned |
 
 Download, QC and quantification of the 48h group (runs SRR2182341 to SRR2182349) were performed by Nur-A-Karima Chowdhury as part of the team's divided workflow. Other parts of the project are documented separately.
@@ -47,3 +48,39 @@ All 9 runs passed the read-count checks (file, fastp and Salmon agree with ENA's
 - `logs/`: fastp and Salmon logs
 - `scripts/`: scripts used to run and record each sample
 -  `scripts/get_runs.sh`: SRA download and conversion of the runs (SRA Toolkit)
+
+
+## Differential expression (48h group)
+
+Step 5 starts from the Step 4 Salmon quantifications of the nine NAc runs (SRR2182341 to SRR2182349) and applies QC and differential expression within the 48h time point only. Design: 3 CON, 3 RES and 3 SUS samples. Results from other time points are documented separately.
+
+### Methods
+
+- **Import:** `tximport` summarised the Salmon transcript estimates to genes (30,099 genes) with the Step 4 transcript-to-gene map (mm9 / Ensembl 67). All 88,315 transcript IDs in every run were found in the map. Because the default reader was blocked on the analysis computer, files were read with `read.delim`, which does not change the counts.
+- **QC:** Salmon mapping rates and read counts were checked per run. PCA was run on variance-stabilised counts (`vst`, blind) and a sample-distance heatmap was drawn.
+- **Outlier rule (pre-registered):** a sample is flagged for exclusion review only if it is both a PCA outlier (more than 3 scaled MAD from the median on PC1 or PC2) and has a mapping rate more than 10 percentage points below the median. A single flag does not lead to exclusion.
+- **Filtering:** genes were kept if CPM was at least 1 in at least 3 samples (14,418 of 30,099 genes kept).
+- **Differential expression:** DESeq2 with design `~ group`; three contrasts (RES vs SUS, SUS vs CON, RES vs CON); adjusted p-value (FDR) threshold 0.05; log2 fold changes shrunk with `ashr`. Filter and threshold were fixed before looking at results.
+- **Software:** R 4.6.1, Bioconductor 3.24 (DESeq2 1.54.2, tximport 1.42.0), ashr 2.2-63. Full session details are in `de/sessionInfo.txt`.
+
+### Results
+
+QC: mapping rates ranged from 76.11% to 81.95%, and the Salmon read counts agreed with the ENA read counts for all 9 runs. No sample met both exclusion criteria, so all 9 samples were kept. SRR2182342, SRR2182344 and SRR2182346 were flagged by PCA only; SRR2182342 was the most separated sample.
+
+| Contrast | Genes tested | FDR < 0.05 | Higher in first group | Higher in second group |
+|---|---|---|---|---|
+| RES vs SUS | 14,413 | 21 | 15 (RES) | 6 (SUS) |
+| SUS vs CON | 14,413 | 71 | 44 (SUS) | 27 (CON) |
+| RES vs CON | 14,413 | 57 | 38 (RES) | 19 (CON) |
+
+"Genes tested" is the number of genes with an adjusted p-value (14,418 passed the filter; 5 per contrast have no adjusted p-value). With three samples per group, statistical power is limited, so effect sizes and uncertainty should be interpreted cautiously.
+
+### Contents of `DifferentialExpression/48h/`
+
+- `de/`: the three contrast tables (`RES_vs_SUS.csv`, `SUS_vs_CON.csv`, `RES_vs_CON.csv`) and `sessionInfo.txt`
+- `qc/`: `sample_qc_48h.csv`, `outlier_flags_48h.csv`, `pca_48h.png`, `sample_distances_48h.png`
+- `reports/`: `de_summary_48h.csv`
+- `metadata/`: `step5_samples_48h.csv` (sample manifest)
+- `scripts/`: `step5_48h.R`
+
+The tximport and DESeq2 objects (`.rds`) are not stored here because of their size; they can be regenerated with the script.
