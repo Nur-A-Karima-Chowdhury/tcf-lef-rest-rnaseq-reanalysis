@@ -1,0 +1,4 @@
+"Timepoint","Contrast","GenesInTable","GenesWithAdjustedP","GenesFDRBelow0_05","HigherInFirstGroup","HigherInSecondGroup"
+"48h","RES_vs_SUS",14418,14413,21,15,6
+"48h","SUS_vs_CON",14418,14413,71,44,27
+"48h","RES_vs_CON",14418,14413,57,38,19
