@@ -10,7 +10,8 @@ Pre-registered RNA-seq reanalysis of TCF/LEF and REST target signatures in stres
 | RNA-seq QC and differential expression (DESeq2), 48h group | [`DifferentialExpression/`](DifferentialExpression/48h) | complete |
 | Target-signature enrichment (fgsea, camera, roast), 48h group | [`results/step6/`](results/step6) | complete (provisional) |
 | Combined analysis across timepoints | (to be added) | planned |
-Download, QC and quantification of the 48h group (runs SRR2182341 to SRR2182349) were performed by Nur-A-Karima Chowdhury as part of the team's divided workflow. Other parts of the project are documented separately.
+
+Download, quantification, differential expression and enrichment analysis of the 48h group (runs SRR2182341 to SRR2182349) were performed by Nur-A-Karima Chowdhury as part of the team's divided workflow. Other parts of the project are documented separately.
 
 ## Quantification (48h group)
 
