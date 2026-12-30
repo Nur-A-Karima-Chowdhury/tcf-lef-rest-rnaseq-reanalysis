@@ -84,7 +84,7 @@ QC: mapping rates ranged from 76.11% to 81.95%, and the Salmon read counts agree
 - `scripts/`: `step5_48h.R`
 
 The tximport and DESeq2 objects (`.rds`) are not stored here because of their size; they can be regenerated with the script.
-## Step 6: target-signature enrichment (48 h, provisional)
+Target-signature enrichment (48 h, provisional)
 
 TCF/LEF (69 genes) and REST (10 genes) sets, tested over 14,415 genes, 3 mice per group.
 
