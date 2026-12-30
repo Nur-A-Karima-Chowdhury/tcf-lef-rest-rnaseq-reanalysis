@@ -84,3 +84,14 @@ QC: mapping rates ranged from 76.11% to 81.95%, and the Salmon read counts agree
 - `scripts/`: `step5_48h.R`
 
 The tximport and DESeq2 objects (`.rds`) are not stored here because of their size; they can be regenerated with the script.
+## Step 6: target-signature enrichment (48 h, provisional)
+
+TCF/LEF (69 genes) and REST (10 genes) sets, tested over 14,415 genes, 3 mice per group.
+
+- Signed fgsea, camera and roast: no set at provisional q < 0.05.
+- Absolute-statistic fgsea (sensitivity): REST, RES vs CON, NES 1.75, q = 0.006. Exploratory, no direction.
+- Adjusted values are not final until all three timepoints are combined.
+
+![48 h enrichment](results/step6/enrichment/48h/fgsea_48h_provisional_nes_v2.png)
+
+Files: [results](results/step6/enrichment/48h), [reports](results/step6/reports), [script](logs/step6)
